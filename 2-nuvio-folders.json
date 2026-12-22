@@ -12,7 +12,8 @@
     "title": "Picked for You",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/picked.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/picked.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/picked.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -47,7 +48,8 @@
     "title": "My Watchlist",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/watchlist.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/watchlist.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/watchlist.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -86,7 +88,8 @@
     "title": "Hidden Gems",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/gems.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/gems.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/gems.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -125,7 +128,8 @@
     "title": "All-Time Greats",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/critics.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/critics.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/critics.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -190,7 +194,8 @@
     "title": "Under 95 Minutes",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/quick.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/quick.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/quick.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -229,7 +234,8 @@
     "title": "Limited Series",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/binge.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/binge.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/binge.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -278,7 +284,8 @@
     "title": "Trending",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/trending.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/trending.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/trending.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -313,7 +320,8 @@
     "title": "Popular",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/popular.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/popular.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/popular.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -352,7 +360,8 @@
     "title": "New Movies",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/newmovies.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/newmovies.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/newmovies.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -391,7 +400,8 @@
     "title": "New Shows",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/newshows.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/newshows.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/newshows.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -430,7 +440,8 @@
     "title": "New Episodes",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/episodes.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/episodes.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/episodes.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -482,7 +493,8 @@
     "title": "In Theaters",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/theaters.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/theaters.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/theaters.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -508,7 +520,8 @@
     "title": "Coming Soon",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/soon.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/soon.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/soon.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -555,9 +568,10 @@
    {
     "id": "nh.streaming.netflix",
     "title": "Netflix",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/netflix.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/49571953.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/netflix.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://64.media.tumblr.com/9f93a9fc2e02fb466eb02a7d2247cb6e/a5b604d3737fc559-49/s500x750/403804744183922f6091d48139021fc3da22f786.gifv",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -620,9 +634,10 @@
    {
     "id": "nh.streaming.hbomax",
     "title": "HBO Max",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/hbomax.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/b59babf1.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/hbomax.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://64.media.tumblr.com/cca7a86d443a0bc88536a2ad6ce72aec/b495f88d5c1df470-a2/s640x960/4cb9b614191d17d02c946b4ca59548cd333c06fd.gifv",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -685,9 +700,10 @@
    {
     "id": "nh.streaming.prime",
     "title": "Prime Video",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/prime.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/5c86c888.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/prime.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://64.media.tumblr.com/5c5ed8bf948c5b3ca63a11544b94c720/55dbe5d6db4b66a5-bf/s500x750/d6686beaab57aa152f1b92a4562f757a1c522a2f.gifv",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -750,9 +766,10 @@
    {
     "id": "nh.streaming.disney",
     "title": "Disney+",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/disney.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/b8c0d25b.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/disney.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://64.media.tumblr.com/ca6dc6d4e8a260c0c5f40c47c7334e57/eb71329b4dc482d5-50/s500x750/e9e82c5bca839be289f3d87863141ebf6d7fca28.gifv",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -815,9 +832,10 @@
    {
     "id": "nh.streaming.hulu",
     "title": "Hulu",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/hulu.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/3a4d1b46.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/hulu.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://64.media.tumblr.com/3a7015de27b570e421a0182a66d0a69b/0ec3a7379449b39d-2d/s1280x1920/962f0dcfa0a2458bd6bf923ff47776f2404bf43a.gifv",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -880,9 +898,10 @@
    {
     "id": "nh.streaming.apple",
     "title": "Apple TV",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/apple.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/4d8f0a8f.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/apple.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://64.media.tumblr.com/d717319220a7d26bdaa88e72f6f76889/d9a7a808f588d8f4-63/s500x750/959b0ca57f53153b2ca9adaf414859e45e3734e6.gifv",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -945,9 +964,10 @@
    {
     "id": "nh.streaming.paramount",
     "title": "Paramount+",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/paramount.jpg",
+    "coverImageUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-art/refs/heads/main/art/streaming-services/paramount-plus/paramount-plus-cover.png",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/paramount.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-art/refs/heads/main/art/streaming-services/paramount-plus/paramount-plus-hover.gif",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1010,9 +1030,10 @@
    {
     "id": "nh.streaming.peacock",
     "title": "Peacock",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/peacock.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/970b675f.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/peacock.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://64.media.tumblr.com/a378bf124ed7d00c8d7430cb8a9ae0cc/9e0da9dbc32641f6-b2/s1280x1920/e8c0ba2f6aadae5b6f532a177926528e94b04d68.gifv",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1075,9 +1096,10 @@
    {
     "id": "nh.streaming.crunchyroll",
     "title": "Crunchyroll",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/crunchyroll.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/129a4038.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/crunchyroll.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://cdn.dribbble.com/userupload/42119533/file/original-3c24d9649543096949cc4262451501b7.gif",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1140,9 +1162,10 @@
    {
     "id": "nh.streaming.shudder",
     "title": "Shudder",
-    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/shudder.jpg",
+    "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/99e24ce1.webp",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/shudder.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/luckynumb3rs/stremio-perfect-setup/refs/heads/main/collections/streaming/focused/shudder.gif",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1217,7 +1240,8 @@
     "title": "Action",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/action.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/action.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/action.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1308,7 +1332,8 @@
     "title": "Adventure",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/adventure.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/adventure.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/adventure.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1399,7 +1424,8 @@
     "title": "Comedy",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/comedy.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/comedy.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/comedy.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1490,7 +1516,8 @@
     "title": "Crime",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/crime.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/crime.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/crime.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1581,7 +1608,8 @@
     "title": "Drama",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/drama.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/drama.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/drama.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1672,7 +1700,8 @@
     "title": "Horror",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/horror.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/horror.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/horror.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1750,7 +1779,8 @@
     "title": "Sci-Fi",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/scifi.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/scifi.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/scifi.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1841,7 +1871,8 @@
     "title": "Fantasy",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/fantasy.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/fantasy.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/fantasy.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -1932,7 +1963,8 @@
     "title": "Thriller",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/thriller.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/thriller.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/thriller.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2010,7 +2042,8 @@
     "title": "Mystery",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/mystery.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/mystery.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/mystery.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2101,7 +2134,8 @@
     "title": "Romance",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/romance.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/romance.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/romance.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2179,7 +2213,8 @@
     "title": "Animation",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/animation.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/animation.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/animation.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2270,7 +2305,8 @@
     "title": "Documentary",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/documentary.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/documentary.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/documentary.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2361,7 +2397,8 @@
     "title": "War & History",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/war.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/war.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/war.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2452,7 +2489,8 @@
     "title": "Western",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/western.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/western.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/western.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2540,7 +2578,8 @@
     "title": "Mind-Bending",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/mind.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/mind.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/mind.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2592,7 +2631,8 @@
     "title": "Adrenaline",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/adrenaline.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/adrenaline.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/adrenaline.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2631,7 +2671,8 @@
     "title": "Feel-Good",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/feelgood.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/feelgood.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/feelgood.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2670,7 +2711,8 @@
     "title": "Dark & Gritty",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/gritty.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/gritty.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/gritty.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2709,7 +2751,8 @@
     "title": "Epics",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/epic.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/epic.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/epic.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2748,7 +2791,8 @@
     "title": "Space",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/space.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/space.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/space.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2787,7 +2831,8 @@
     "title": "Time Travel",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/timetravel.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/timetravel.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/timetravel.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2826,7 +2871,8 @@
     "title": "Spies",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/spies.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/spies.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/spies.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2865,7 +2911,8 @@
     "title": "Revenge",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/revenge.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/revenge.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/revenge.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2904,7 +2951,8 @@
     "title": "Superheroes",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/superheroes.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/superheroes.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/superheroes.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2943,7 +2991,8 @@
     "title": "Vampires",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/vampires.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/vampires.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/vampires.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -2982,7 +3031,8 @@
     "title": "Rom-Coms",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/romcom.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/romcom.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/romcom.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3021,7 +3071,8 @@
     "title": "Martial Arts",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/martial.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/martial.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/martial.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3070,7 +3121,8 @@
     "title": "Sci-Fi Sagas",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/fsci.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/fsci.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/fsci.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3213,7 +3265,8 @@
     "title": "Fantasy Worlds",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/ffantasy.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/ffantasy.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/ffantasy.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3304,7 +3357,8 @@
     "title": "Action Series",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/faction.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/faction.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/faction.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3434,7 +3488,8 @@
     "title": "Horror Series",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/fhorror.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/fhorror.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/fhorror.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3551,7 +3606,8 @@
     "title": "Marvel",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/marvel.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/marvel.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/marvel.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3590,7 +3646,8 @@
     "title": "DC",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/dc.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/dc.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/dc.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3629,7 +3686,8 @@
     "title": "Animation Studios",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/studios.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/studios.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/studios.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3694,7 +3752,8 @@
     "title": "Crime & Heist",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/heist.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/heist.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/heist.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3847,7 +3906,8 @@
     "title": "2020s",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d20.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d20.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/d20.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3899,7 +3959,8 @@
     "title": "2010s",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d10.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d10.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/d10.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -3951,7 +4012,8 @@
     "title": "2000s",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d00.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d00.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/d00.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4003,7 +4065,8 @@
     "title": "1990s",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d90.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d90.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/d90.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4055,7 +4118,8 @@
     "title": "1980s",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d80.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d80.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/d80.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4107,7 +4171,8 @@
     "title": "1970s",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d70.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d70.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/d70.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4169,7 +4234,8 @@
     "title": "Korea",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/korea.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/korea.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/korea.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4221,7 +4287,8 @@
     "title": "Japan",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/japan.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/japan.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/japan.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4273,7 +4340,8 @@
     "title": "Anime",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/anime.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/anime.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/anime.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4325,7 +4393,8 @@
     "title": "France",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/france.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/france.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/france.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4377,7 +4446,8 @@
     "title": "Nordic",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/nordic.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/nordic.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/nordic.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4429,7 +4499,8 @@
     "title": "Spain & Latin America",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/latin.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/latin.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/latin.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4481,7 +4552,8 @@
     "title": "India",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/india.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/india.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/india.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
@@ -4533,7 +4605,8 @@
     "title": "Britain",
     "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/britain.jpg",
     "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/britain.jpg",
-    "focusGifEnabled": false,
+    "focusGifUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/hover/britain.webp",
+    "focusGifEnabled": true,
     "tileShape": "LANDSCAPE",
     "hideTitle": true,
     "sources": [
