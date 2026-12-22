@@ -1,0 +1,4585 @@
+[
+ {
+  "id": "nh.foryou",
+  "title": "For You",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "nh.foryou.picked",
+    "title": "Picked for You",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/picked.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/picked.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "trakt.recommendations.movies"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "trakt.recommendations.shows"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "trakt.recommendations.movies"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "trakt.recommendations.shows"
+     }
+    ]
+   },
+   {
+    "id": "nh.foryou.watchlist",
+    "title": "My Watchlist",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/watchlist.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/watchlist.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "trakt.watchlist.movies",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "trakt.watchlist.series",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "trakt.watchlist.movies",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "trakt.watchlist.series",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.foryou.gems",
+    "title": "Hidden Gems",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/gems.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/gems.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_gem_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_gem_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.foryou.critics",
+    "title": "All-Time Greats",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/critics.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/critics.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_great_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_great_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_year_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_year_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_great_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_great_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_year_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_year_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.foryou.quick",
+    "title": "Under 95 Minutes",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/quick.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/quick.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_short_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_short_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_short_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_short_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.foryou.binge",
+    "title": "Limited Series",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/binge.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/binge.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_mini",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_mini_new",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_mini",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_mini_new",
+      "genre": "None"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nh.new",
+  "title": "New & Trending",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "nh.new.trending",
+    "title": "Trending",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/trending.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/trending.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.trending"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.trending"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.trending"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.trending"
+     }
+    ]
+   },
+   {
+    "id": "nh.new.popular",
+    "title": "Popular",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/popular.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/popular.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.new.newmovies",
+    "title": "New Movies",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/newmovies.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/newmovies.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_year_m",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_year_m",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.new.newshows",
+    "title": "New Shows",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/newshows.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/newshows.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_new_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_year_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_new_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_year_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.new.episodes",
+    "title": "New Episodes",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/episodes.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/episodes.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "trakt.unwatched",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_eps",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "trakt.calendar",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "trakt.unwatched",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_eps",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "trakt.calendar",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.new.theaters",
+    "title": "In Theaters",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/theaters.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/theaters.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_theaters",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_theaters",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.new.soon",
+    "title": "Coming Soon",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/soon.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/soon.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_soon_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_soon_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_soon_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_soon_s",
+      "genre": "None"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nh.streaming",
+  "title": "Streaming",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "nh.streaming.netflix",
+    "title": "Netflix",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/netflix.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/netflix.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_netflix_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_netflix_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_netflix_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_netflix_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_netflix_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_netflix_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_netflix_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_netflix_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.hbomax",
+    "title": "HBO Max",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/hbomax.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/hbomax.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_hbomax_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_hbomax_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_hbomax_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_hbomax_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_hbomax_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_hbomax_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_hbomax_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_hbomax_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.prime",
+    "title": "Prime Video",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/prime.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/prime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_prime_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_prime_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_prime_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_prime_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_prime_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_prime_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_prime_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_prime_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.disney",
+    "title": "Disney+",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/disney.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/disney.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_disney_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_disney_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_disney_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_disney_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_disney_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_disney_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_disney_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_disney_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.hulu",
+    "title": "Hulu",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/hulu.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/hulu.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_hulu_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_hulu_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_hulu_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_hulu_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_hulu_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_hulu_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_hulu_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_hulu_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.apple",
+    "title": "Apple TV",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/apple.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/apple.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_apple_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_apple_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_apple_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_apple_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_apple_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_apple_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_apple_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_apple_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.paramount",
+    "title": "Paramount+",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/paramount.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/paramount.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_paramount_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_paramount_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_paramount_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_paramount_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_paramount_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_paramount_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_paramount_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_paramount_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.peacock",
+    "title": "Peacock",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/peacock.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/peacock.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_peacock_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_peacock_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_peacock_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_peacock_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_peacock_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_peacock_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_peacock_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_peacock_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.crunchyroll",
+    "title": "Crunchyroll",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/crunchyroll.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/crunchyroll.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_crunchyroll_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_crunchyroll_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_crunchyroll_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_crunchyroll_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_crunchyroll_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_crunchyroll_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_crunchyroll_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_crunchyroll_st",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.streaming.shudder",
+    "title": "Shudder",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/shudder.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/shudder.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_shudder_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_shudder_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_shudder_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_shudder_st",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_shudder_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_shudder_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_shudder_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_shudder_st",
+      "genre": "None"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nh.genres",
+  "title": "Genres",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "nh.genres.action",
+    "title": "Action",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/action.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/action.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Action"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Action & Adventure"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Action"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Action"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Action & Adventure"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Action"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Action"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Action & Adventure"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Action"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Action"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Action & Adventure"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Action"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.adventure",
+    "title": "Adventure",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/adventure.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/adventure.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Adventure"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Action & Adventure"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Adventure"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Adventure"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Action & Adventure"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Adventure"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Adventure"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Action & Adventure"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Adventure"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Adventure"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Action & Adventure"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Adventure"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.comedy",
+    "title": "Comedy",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/comedy.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/comedy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Comedy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Comedy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Comedy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Comedy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Comedy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Comedy"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Comedy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Comedy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Comedy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Comedy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Comedy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Comedy"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.crime",
+    "title": "Crime",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/crime.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/crime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Crime"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Crime"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Crime"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Crime"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Crime"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Crime"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Crime"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Crime"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Crime"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Crime"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Crime"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Crime"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.drama",
+    "title": "Drama",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/drama.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/drama.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Drama"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Drama"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Drama"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Drama"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Drama"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Drama"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Drama"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Drama"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Drama"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Drama"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Drama"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Drama"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.horror",
+    "title": "Horror",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/horror.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/horror.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Horror"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_shudder_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Horror"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Horror"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Horror"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Horror"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_shudder_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Horror"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Horror"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Horror"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.scifi",
+    "title": "Sci-Fi",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/scifi.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/scifi.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Science Fiction"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Sci-Fi & Fantasy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Science Fiction"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Science Fiction"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Sci-Fi & Fantasy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Science Fiction"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Science Fiction"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Sci-Fi & Fantasy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Science Fiction"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Science Fiction"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Sci-Fi & Fantasy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Science Fiction"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.fantasy",
+    "title": "Fantasy",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/fantasy.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/fantasy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Fantasy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Sci-Fi & Fantasy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Fantasy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Fantasy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Sci-Fi & Fantasy"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Fantasy"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Fantasy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Sci-Fi & Fantasy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Fantasy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Fantasy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Sci-Fi & Fantasy"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Fantasy"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.thriller",
+    "title": "Thriller",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/thriller.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/thriller.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Thriller"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Thriller"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Thriller"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Thriller"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Crime"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Thriller"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Thriller"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Thriller"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Thriller"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Crime"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.mystery",
+    "title": "Mystery",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/mystery.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/mystery.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Mystery"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Mystery"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Mystery"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Mystery"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Mystery"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Mystery"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Mystery"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Mystery"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Mystery"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Mystery"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Mystery"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Mystery"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.romance",
+    "title": "Romance",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/romance.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/romance.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Romance"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_romcom_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Romance"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Romance"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Romance"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Romance"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_romcom_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Romance"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Romance"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Romance"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.animation",
+    "title": "Animation",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/animation.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/animation.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Animation"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Animation"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Animation"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Animation"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Animation"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Animation"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Animation"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Animation"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Animation"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Animation"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Animation"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Animation"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.documentary",
+    "title": "Documentary",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/documentary.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/documentary.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Documentary"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Documentary"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Documentary"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Documentary"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Documentary"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Documentary"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Documentary"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Documentary"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_new_m",
+      "genre": "Documentary"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Documentary"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Documentary"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Documentary"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.war",
+    "title": "War & History",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/war.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/war.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "War"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "War & Politics"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "War"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "War & Politics"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "War"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "History"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "War"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "War & Politics"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "War"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "War & Politics"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "War"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "History"
+     }
+    ]
+   },
+   {
+    "id": "nh.genres.western",
+    "title": "Western",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/western.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/western.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Western"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Western"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Western"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Western"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Western"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pop_m",
+      "genre": "Western"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_pop_s",
+      "genre": "Western"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_top_m",
+      "genre": "Western"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_top_s",
+      "genre": "Western"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_gem_m",
+      "genre": "Western"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nh.moods",
+  "title": "Moods & Themes",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "nh.moods.mind",
+    "title": "Mind-Bending",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/mind.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/mind.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_mind_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_mind_t",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_mind_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_mind_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_mind_t",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_mind_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.adrenaline",
+    "title": "Adrenaline",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/adrenaline.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/adrenaline.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_adren_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_adren_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_adren_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_adren_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.feelgood",
+    "title": "Feel-Good",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/feelgood.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/feelgood.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_feel_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_feel_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_feel_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_feel_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.gritty",
+    "title": "Dark & Gritty",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/gritty.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/gritty.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_grit_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_grit_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_grit_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_grit_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.epic",
+    "title": "Epics",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/epic.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/epic.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_epic_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_epic_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_epic_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_epic_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.space",
+    "title": "Space",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/space.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/space.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_space_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_space_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_space_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_space_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.timetravel",
+    "title": "Time Travel",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/timetravel.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/timetravel.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_timetravel_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_timetravel_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_timetravel_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_timetravel_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.spies",
+    "title": "Spies",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/spies.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/spies.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_spies_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_spies_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_spies_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_spies_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.revenge",
+    "title": "Revenge",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/revenge.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/revenge.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_revenge_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_revenge_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_revenge_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_revenge_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.superheroes",
+    "title": "Superheroes",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/superheroes.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/superheroes.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_superheroes_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_superheroes_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_superheroes_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_superheroes_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.vampires",
+    "title": "Vampires",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/vampires.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/vampires.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_vampires_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_vampires_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_vampires_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_vampires_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.romcom",
+    "title": "Rom-Coms",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/romcom.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/romcom.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_romcom_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_romcom_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_romcom_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_romcom_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.moods.martial",
+    "title": "Martial Arts",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/martial.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/martial.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_martial_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_martial_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_martial_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_martial_s",
+      "genre": "None"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nh.franchises",
+  "title": "Franchises",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "nh.franchises.fsci",
+    "title": "Sci-Fi Sagas",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/fsci.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/fsci.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.10",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.726871",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.8091",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.399",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.528",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.2344",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.173710",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.115575",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.328",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.264",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.10",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.726871",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.8091",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.399",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.528",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.2344",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.173710",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.115575",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.328",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.264",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.franchises.ffantasy",
+    "title": "Fantasy Worlds",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/ffantasy.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/ffantasy.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.119",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.121938",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1241",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.295",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.131635",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1733",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.119",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.121938",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1241",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.295",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.131635",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1733",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.franchises.faction",
+    "title": "Action Series",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/faction.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/faction.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.404609",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.87359",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.645",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.31562",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.9485",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.8945",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1570",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.84",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1575",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.404609",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.87359",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.645",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.31562",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.9485",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.8945",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1570",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.84",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1575",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.franchises.fhorror",
+    "title": "Horror Series",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/fhorror.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/fhorror.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.2602",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.313086",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.91361",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.656",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.8864",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1960",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.8581",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.9735",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.2602",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.313086",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.91361",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.656",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.8864",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.1960",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.8581",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.9735",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.franchises.marvel",
+    "title": "Marvel",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/marvel.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/marvel.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_marvel_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_marvel_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_marvel_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_marvel_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.franchises.dc",
+    "title": "DC",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/dc.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/dc.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_dc_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_dc_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_dc_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_dc_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.franchises.studios",
+    "title": "Animation Studios",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/studios.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/studios.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pixar_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_dreamworks_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_ghibli_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_illumination_m",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_pixar_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_dreamworks_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_ghibli_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_illumination_m",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.franchises.heist",
+    "title": "Crime & Heist",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/heist.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/heist.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.230",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.304",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.263",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.382685",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.102322",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.523855",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.945",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.14890",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.90863",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.85861",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.230",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.304",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.263",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.382685",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.102322",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.523855",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.945",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.14890",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.90863",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.collection.85861",
+      "genre": "None"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nh.decades",
+  "title": "Decades",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "nh.decades.d20",
+    "title": "2020s",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d20.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d20.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d20_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d20_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d20_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d20_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d20_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d20_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.decades.d10",
+    "title": "2010s",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d10.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d10.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d10_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d10_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d10_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d10_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d10_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d10_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.decades.d00",
+    "title": "2000s",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d00.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d00.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d00_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d00_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d00_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d00_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d00_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d00_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.decades.d90",
+    "title": "1990s",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d90.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d90.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d90_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d90_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d90_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d90_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d90_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d90_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.decades.d80",
+    "title": "1980s",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d80.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d80.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d80_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d80_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d80_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d80_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d80_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d80_s",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.decades.d70",
+    "title": "1970s",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/d70.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/d70.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d70_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d70_mt",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d70_s",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d70_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_d70_mt",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_d70_s",
+      "genre": "None"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nh.world",
+  "title": "Around the World",
+  "pinToTop": false,
+  "focusGlowEnabled": true,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": false,
+  "folders": [
+   {
+    "id": "nh.world.korea",
+    "title": "Korea",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/korea.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/korea.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_korea_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_korea_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_korea_mt",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_korea_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_korea_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_korea_mt",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.world.japan",
+    "title": "Japan",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/japan.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/japan.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_japan_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_japan_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_japan_mt",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_japan_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_japan_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_japan_mt",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.world.anime",
+    "title": "Anime",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/anime.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/anime.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_anime_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_anime_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_anime_mt",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_anime_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_anime_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_anime_mt",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.world.france",
+    "title": "France",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/france.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/france.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_france_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_france_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_france_mt",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_france_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_france_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_france_mt",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.world.nordic",
+    "title": "Nordic",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/nordic.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/nordic.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_nordic_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_nordic_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_nordic_mt",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_nordic_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_nordic_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_nordic_mt",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.world.latin",
+    "title": "Spain & Latin America",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/latin.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/latin.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_latin_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_latin_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_latin_mt",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_latin_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_latin_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_latin_mt",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.world.india",
+    "title": "India",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/india.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/india.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_india_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_india_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_india_mt",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_india_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_india_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_india_mt",
+      "genre": "None"
+     }
+    ]
+   },
+   {
+    "id": "nh.world.britain",
+    "title": "Britain",
+    "coverImageUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/covers/britain.jpg",
+    "heroBackdropUrl": "https://raw.githubusercontent.com/Duckerr/nuvio-home/main/backdrops/britain.jpg",
+    "focusGifEnabled": false,
+    "tileShape": "LANDSCAPE",
+    "hideTitle": true,
+    "sources": [
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_britain_m",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_britain_s",
+      "genre": "None"
+     },
+     {
+      "provider": "addon",
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_britain_mt",
+      "genre": "None"
+     }
+    ],
+    "catalogSources": [
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_britain_m",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "series",
+      "catalogId": "tmdb.discover.series.nh_britain_s",
+      "genre": "None"
+     },
+     {
+      "addonId": "aio-metadata",
+      "type": "movie",
+      "catalogId": "tmdb.discover.movie.nh_britain_mt",
+      "genre": "None"
+     }
+    ]
+   }
+  ]
+ }
+]

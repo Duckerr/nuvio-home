@@ -1,0 +1,6754 @@
+{
+ "version": 1,
+ "exportedAt": "2026-12-22T17:00:00.000Z",
+ "catalogs": [
+  {
+   "id": "trakt.recommendations.movies",
+   "type": "movie",
+   "name": "Recommended Movies",
+   "enabled": true,
+   "showInHome": true,
+   "source": "trakt",
+   "cacheTTL": 21600,
+   "metadata": {
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "trakt.recommendations.shows",
+   "type": "series",
+   "name": "Recommended Shows",
+   "enabled": true,
+   "showInHome": true,
+   "source": "trakt",
+   "cacheTTL": 21600,
+   "metadata": {
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.trending",
+   "type": "movie",
+   "name": "Trending Movies",
+   "enabled": true,
+   "showInHome": true,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.trending",
+   "type": "series",
+   "name": "Trending Shows",
+   "enabled": true,
+   "showInHome": true,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "trakt.watchlist.movies",
+   "type": "movie",
+   "name": "Watchlist Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "trakt",
+   "cacheTTL": 3600,
+   "metadata": {
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "trakt.watchlist.series",
+   "type": "series",
+   "name": "Watchlist Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "trakt",
+   "cacheTTL": 3600,
+   "metadata": {
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_gem_m",
+   "type": "movie",
+   "name": "Hidden Gem Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "randomizePerPage": true,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_average.gte": 7,
+      "vote_count.gte": 150,
+      "vote_count.lte": 1500,
+      "with_runtime.gte": 70
+     },
+     "formState": {
+      "catalogName": "Hidden Gem Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 150,
+      "voteAverageRange": [
+       7,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_gem_s",
+   "type": "series",
+   "name": "Hidden Gem Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "randomizePerPage": true,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_average.gte": 7.8,
+      "vote_count.gte": 50,
+      "vote_count.lte": 500,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Hidden Gem Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       7.8,
+       10
+      ],
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_great_m",
+   "type": "movie",
+   "name": "Greatest Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 5000
+     },
+     "formState": {
+      "catalogName": "Greatest Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 5000
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_great_s",
+   "type": "series",
+   "name": "Greatest Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 1500,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Greatest Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 1500,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_year_m",
+   "type": "movie",
+   "name": "Best Movies of the Past Year",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "primary_release_date.gte": "__tmdb_date__:last_365_days:from",
+      "primary_release_date.lte": "__tmdb_date__:last_365_days:to",
+      "vote_count.gte": 300
+     },
+     "formState": {
+      "catalogName": "Best Movies of the Past Year",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 300,
+      "movieDatePreset": "last_365_days"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_year_s",
+   "type": "series",
+   "name": "Best New Shows of the Past Year",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "first_air_date.gte": "__tmdb_date__:last_365_days:from",
+      "first_air_date.lte": "__tmdb_date__:last_365_days:to",
+      "vote_count.gte": 100,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Best New Shows of the Past Year",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "seriesDatePreset": "last_365_days"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_short_m",
+   "type": "movie",
+   "name": "Movies Under 95 Minutes",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "randomizePerPage": true,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_runtime.gte": 60,
+      "with_runtime.lte": 94,
+      "vote_average.gte": 6.5,
+      "vote_count.gte": 300
+     },
+     "formState": {
+      "catalogName": "Movies Under 95 Minutes",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 300,
+      "voteAverageRange": [
+       6.5,
+       10
+      ],
+      "runtimeRange": [
+       60,
+       94
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_short_s",
+   "type": "series",
+   "name": "Shows With Short Episodes",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_runtime.lte": 30,
+      "vote_average.gte": 7.5,
+      "vote_count.gte": 100,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Shows With Short Episodes",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "voteAverageRange": [
+       7.5,
+       10
+      ],
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "runtimeRange": [
+       0,
+       30
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_mini",
+   "type": "series",
+   "name": "Top Limited Series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "with_type": "2",
+      "vote_count.gte": 200,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Top Limited Series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "tmdbTvTypes": [
+       "2"
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_mini_new",
+   "type": "series",
+   "name": "New Limited Series",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_type": "2",
+      "first_air_date.gte": "__tmdb_date__:last_730_days:from",
+      "first_air_date.lte": "__tmdb_date__:last_730_days:to",
+      "vote_count.gte": 20,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "New Limited Series",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "tmdbTvTypes": [
+       "2"
+      ],
+      "seriesDatePreset": "last_730_days"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_pop_m",
+   "type": "movie",
+   "name": "Popular Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 100,
+      "release_date.lte": "__tmdb_date__:today:to",
+      "region": "US",
+      "with_release_type": "4|5|6"
+     },
+     "formState": {
+      "catalogName": "Popular Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": true,
+      "voteCountMin": 100,
+      "tmdbMovieReleaseTypes": [
+       "4",
+       "5",
+       "6"
+      ],
+      "releaseRegion": "US"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_pop_s",
+   "type": "series",
+   "name": "Popular Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "first_air_date.lte": "__tmdb_date__:today:to",
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Popular Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_new_m",
+   "type": "movie",
+   "name": "New Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "region": "US",
+      "with_release_type": "4",
+      "release_date.gte": "__tmdb_date__:last_90_days:from",
+      "release_date.lte": "__tmdb_date__:last_90_days:to",
+      "primary_release_date.gte": "__tmdb_date__:last_365_days:from",
+      "vote_count.gte": 20
+     },
+     "formState": {
+      "catalogName": "New Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "tmdbMovieReleaseTypes": [
+       "4"
+      ],
+      "releaseRegion": "US",
+      "movieDatePreset": "last_90_days"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_new_s",
+   "type": "series",
+   "name": "New Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "first_air_date.gte": "__tmdb_date__:last_90_days:from",
+      "first_air_date.lte": "__tmdb_date__:last_90_days:to",
+      "vote_count.gte": 10,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "New Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 10,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "seriesDatePreset": "last_90_days"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "trakt.unwatched",
+   "type": "series",
+   "name": "My Shows: Recently Aired",
+   "enabled": true,
+   "showInHome": false,
+   "source": "trakt",
+   "cacheTTL": 1800,
+   "metadata": {
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_eps",
+   "type": "series",
+   "name": "Popular Shows Airing This Week",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "air_date.gte": "__tmdb_date__:last_7_days:from",
+      "air_date.lte": "__tmdb_date__:last_7_days:to",
+      "vote_count.gte": 20,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Popular Shows Airing This Week",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "airDatePreset": "last_7_days"
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "trakt.calendar",
+   "type": "series",
+   "name": "My Shows: Airing Soon",
+   "enabled": true,
+   "showInHome": false,
+   "source": "trakt",
+   "cacheTTL": 1800,
+   "metadata": {
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_theaters",
+   "type": "movie",
+   "name": "In Theaters",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "region": "US",
+      "with_release_type": "2|3",
+      "release_date.gte": "__tmdb_date__:last_45_days:from",
+      "release_date.lte": "__tmdb_date__:last_45_days:to",
+      "primary_release_date.gte": "__tmdb_date__:last_120_days:from",
+      "vote_count.gte": 5
+     },
+     "formState": {
+      "catalogName": "In Theaters",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 5,
+      "tmdbMovieReleaseTypes": [
+       "2",
+       "3"
+      ],
+      "releaseRegion": "US",
+      "movieDatePreset": "last_45_days"
+     }
+    },
+    "hideWatchedTrakt": true,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_soon_m",
+   "type": "movie",
+   "name": "Upcoming Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "primary_release_date.gte": "__tmdb_date__:next_120_days:from",
+      "primary_release_date.lte": "__tmdb_date__:next_120_days:to",
+      "region": "US"
+     },
+     "formState": {
+      "catalogName": "Upcoming Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "movieDatePreset": "next_120_days",
+      "releaseRegion": "US"
+     }
+    },
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_soon_s",
+   "type": "series",
+   "name": "Upcoming Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "first_air_date.gte": "__tmdb_date__:next_120_days:from",
+      "first_air_date.lte": "__tmdb_date__:next_120_days:to",
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Upcoming Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "seriesDatePreset": "next_120_days"
+     }
+    },
+    "hideWatchedTrakt": false,
+    "hideUnreleasedShows": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_top_m",
+   "type": "movie",
+   "name": "Top Rated Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 700
+     },
+     "formState": {
+      "catalogName": "Top Rated Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 700
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_top_s",
+   "type": "series",
+   "name": "Top Rated Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 200,
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Top Rated Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_netflix_m",
+   "type": "movie",
+   "name": "Netflix Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "watch_region": "US",
+      "with_watch_providers": "8|1796|175",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Netflix Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 8,
+        "label": "Netflix"
+       },
+       {
+        "id": 1796,
+        "label": "Netflix"
+       },
+       {
+        "id": 175,
+        "label": "Netflix"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_netflix_s",
+   "type": "series",
+   "name": "Netflix Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "8|1796|175",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Netflix Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 8,
+        "label": "Netflix"
+       },
+       {
+        "id": 1796,
+        "label": "Netflix"
+       },
+       {
+        "id": 175,
+        "label": "Netflix"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_netflix_mt",
+   "type": "movie",
+   "name": "Best Netflix Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 400,
+      "watch_region": "US",
+      "with_watch_providers": "8|1796|175",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Netflix Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 8,
+        "label": "Netflix"
+       },
+       {
+        "id": 1796,
+        "label": "Netflix"
+       },
+       {
+        "id": 175,
+        "label": "Netflix"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_netflix_st",
+   "type": "series",
+   "name": "Best Netflix Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 100,
+      "watch_region": "US",
+      "with_watch_providers": "8|1796|175",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Netflix Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 8,
+        "label": "Netflix"
+       },
+       {
+        "id": 1796,
+        "label": "Netflix"
+       },
+       {
+        "id": 175,
+        "label": "Netflix"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_hbomax_m",
+   "type": "movie",
+   "name": "HBO Max Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "watch_region": "US",
+      "with_watch_providers": "1899|1825",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "HBO Max Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 1899,
+        "label": "HBO Max"
+       },
+       {
+        "id": 1825,
+        "label": "HBO Max"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_hbomax_s",
+   "type": "series",
+   "name": "HBO Max Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "1899|1825",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "HBO Max Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 1899,
+        "label": "HBO Max"
+       },
+       {
+        "id": 1825,
+        "label": "HBO Max"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_hbomax_mt",
+   "type": "movie",
+   "name": "Best HBO Max Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 400,
+      "watch_region": "US",
+      "with_watch_providers": "1899|1825",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best HBO Max Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 1899,
+        "label": "HBO Max"
+       },
+       {
+        "id": 1825,
+        "label": "HBO Max"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_hbomax_st",
+   "type": "series",
+   "name": "Best HBO Max Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 100,
+      "watch_region": "US",
+      "with_watch_providers": "1899|1825",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best HBO Max Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 1899,
+        "label": "HBO Max"
+       },
+       {
+        "id": 1825,
+        "label": "HBO Max"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_prime_m",
+   "type": "movie",
+   "name": "Prime Video Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "watch_region": "US",
+      "with_watch_providers": "9|613|2100",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Prime Video Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 9,
+        "label": "Prime Video"
+       },
+       {
+        "id": 613,
+        "label": "Prime Video"
+       },
+       {
+        "id": 2100,
+        "label": "Prime Video"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_prime_s",
+   "type": "series",
+   "name": "Prime Video Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "9|613|2100",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Prime Video Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 9,
+        "label": "Prime Video"
+       },
+       {
+        "id": 613,
+        "label": "Prime Video"
+       },
+       {
+        "id": 2100,
+        "label": "Prime Video"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_prime_mt",
+   "type": "movie",
+   "name": "Best Prime Video Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 400,
+      "watch_region": "US",
+      "with_watch_providers": "9|613|2100",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Prime Video Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 9,
+        "label": "Prime Video"
+       },
+       {
+        "id": 613,
+        "label": "Prime Video"
+       },
+       {
+        "id": 2100,
+        "label": "Prime Video"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_prime_st",
+   "type": "series",
+   "name": "Best Prime Video Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 100,
+      "watch_region": "US",
+      "with_watch_providers": "9|613|2100",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Prime Video Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 9,
+        "label": "Prime Video"
+       },
+       {
+        "id": 613,
+        "label": "Prime Video"
+       },
+       {
+        "id": 2100,
+        "label": "Prime Video"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_disney_m",
+   "type": "movie",
+   "name": "Disney+ Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "watch_region": "US",
+      "with_watch_providers": "337",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Disney+ Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 337,
+        "label": "Disney+"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_disney_s",
+   "type": "series",
+   "name": "Disney+ Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "337",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Disney+ Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 337,
+        "label": "Disney+"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_disney_mt",
+   "type": "movie",
+   "name": "Best Disney+ Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 400,
+      "watch_region": "US",
+      "with_watch_providers": "337",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Disney+ Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 337,
+        "label": "Disney+"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_disney_st",
+   "type": "series",
+   "name": "Best Disney+ Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 100,
+      "watch_region": "US",
+      "with_watch_providers": "337",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Disney+ Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 337,
+        "label": "Disney+"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_hulu_m",
+   "type": "movie",
+   "name": "Hulu Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "watch_region": "US",
+      "with_watch_providers": "15",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Hulu Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 15,
+        "label": "Hulu"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_hulu_s",
+   "type": "series",
+   "name": "Hulu Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "15",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Hulu Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 15,
+        "label": "Hulu"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_hulu_mt",
+   "type": "movie",
+   "name": "Best Hulu Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 400,
+      "watch_region": "US",
+      "with_watch_providers": "15",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Hulu Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 15,
+        "label": "Hulu"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_hulu_st",
+   "type": "series",
+   "name": "Best Hulu Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 100,
+      "watch_region": "US",
+      "with_watch_providers": "15",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Hulu Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 15,
+        "label": "Hulu"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_apple_m",
+   "type": "movie",
+   "name": "Apple TV Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "watch_region": "US",
+      "with_watch_providers": "350|2243",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Apple TV Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 350,
+        "label": "Apple TV"
+       },
+       {
+        "id": 2243,
+        "label": "Apple TV"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_apple_s",
+   "type": "series",
+   "name": "Apple TV Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "350|2243",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Apple TV Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 350,
+        "label": "Apple TV"
+       },
+       {
+        "id": 2243,
+        "label": "Apple TV"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_apple_mt",
+   "type": "movie",
+   "name": "Best Apple TV Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 400,
+      "watch_region": "US",
+      "with_watch_providers": "350|2243",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Apple TV Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 350,
+        "label": "Apple TV"
+       },
+       {
+        "id": 2243,
+        "label": "Apple TV"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_apple_st",
+   "type": "series",
+   "name": "Best Apple TV Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 100,
+      "watch_region": "US",
+      "with_watch_providers": "350|2243",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Apple TV Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 350,
+        "label": "Apple TV"
+       },
+       {
+        "id": 2243,
+        "label": "Apple TV"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_paramount_m",
+   "type": "movie",
+   "name": "Paramount+ Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "watch_region": "US",
+      "with_watch_providers": "2303|2616|582|633|1853",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Paramount+ Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 2303,
+        "label": "Paramount+"
+       },
+       {
+        "id": 2616,
+        "label": "Paramount+"
+       },
+       {
+        "id": 582,
+        "label": "Paramount+"
+       },
+       {
+        "id": 633,
+        "label": "Paramount+"
+       },
+       {
+        "id": 1853,
+        "label": "Paramount+"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_paramount_s",
+   "type": "series",
+   "name": "Paramount+ Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "2303|2616|582|633|1853",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Paramount+ Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 2303,
+        "label": "Paramount+"
+       },
+       {
+        "id": 2616,
+        "label": "Paramount+"
+       },
+       {
+        "id": 582,
+        "label": "Paramount+"
+       },
+       {
+        "id": 633,
+        "label": "Paramount+"
+       },
+       {
+        "id": 1853,
+        "label": "Paramount+"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_paramount_mt",
+   "type": "movie",
+   "name": "Best Paramount+ Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 400,
+      "watch_region": "US",
+      "with_watch_providers": "2303|2616|582|633|1853",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Paramount+ Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 2303,
+        "label": "Paramount+"
+       },
+       {
+        "id": 2616,
+        "label": "Paramount+"
+       },
+       {
+        "id": 582,
+        "label": "Paramount+"
+       },
+       {
+        "id": 633,
+        "label": "Paramount+"
+       },
+       {
+        "id": 1853,
+        "label": "Paramount+"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_paramount_st",
+   "type": "series",
+   "name": "Best Paramount+ Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 100,
+      "watch_region": "US",
+      "with_watch_providers": "2303|2616|582|633|1853",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Paramount+ Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 2303,
+        "label": "Paramount+"
+       },
+       {
+        "id": 2616,
+        "label": "Paramount+"
+       },
+       {
+        "id": 582,
+        "label": "Paramount+"
+       },
+       {
+        "id": 633,
+        "label": "Paramount+"
+       },
+       {
+        "id": 1853,
+        "label": "Paramount+"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_peacock_m",
+   "type": "movie",
+   "name": "Peacock Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "watch_region": "US",
+      "with_watch_providers": "386|387",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Peacock Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 386,
+        "label": "Peacock"
+       },
+       {
+        "id": 387,
+        "label": "Peacock"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_peacock_s",
+   "type": "series",
+   "name": "Peacock Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "386|387",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Peacock Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 386,
+        "label": "Peacock"
+       },
+       {
+        "id": 387,
+        "label": "Peacock"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_peacock_mt",
+   "type": "movie",
+   "name": "Best Peacock Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 400,
+      "watch_region": "US",
+      "with_watch_providers": "386|387",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Peacock Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 386,
+        "label": "Peacock"
+       },
+       {
+        "id": 387,
+        "label": "Peacock"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_peacock_st",
+   "type": "series",
+   "name": "Best Peacock Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 100,
+      "watch_region": "US",
+      "with_watch_providers": "386|387",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Peacock Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 386,
+        "label": "Peacock"
+       },
+       {
+        "id": 387,
+        "label": "Peacock"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_crunchyroll_m",
+   "type": "movie",
+   "name": "Crunchyroll Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 10,
+      "watch_region": "US",
+      "with_watch_providers": "283|1968",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Crunchyroll Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 10,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 283,
+        "label": "Crunchyroll"
+       },
+       {
+        "id": 1968,
+        "label": "Crunchyroll"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_crunchyroll_s",
+   "type": "series",
+   "name": "Crunchyroll Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 5,
+      "watch_region": "US",
+      "with_watch_providers": "283|1968",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Crunchyroll Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 5,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 283,
+        "label": "Crunchyroll"
+       },
+       {
+        "id": 1968,
+        "label": "Crunchyroll"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_crunchyroll_mt",
+   "type": "movie",
+   "name": "Best Crunchyroll Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 60,
+      "watch_region": "US",
+      "with_watch_providers": "283|1968",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Crunchyroll Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 60,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 283,
+        "label": "Crunchyroll"
+       },
+       {
+        "id": 1968,
+        "label": "Crunchyroll"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_crunchyroll_st",
+   "type": "series",
+   "name": "Best Crunchyroll Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "283|1968",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Crunchyroll Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 283,
+        "label": "Crunchyroll"
+       },
+       {
+        "id": 1968,
+        "label": "Crunchyroll"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_shudder_m",
+   "type": "movie",
+   "name": "Shudder Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 10,
+      "watch_region": "US",
+      "with_watch_providers": "99|204|2049",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Shudder Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 10,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 99,
+        "label": "Shudder"
+       },
+       {
+        "id": 204,
+        "label": "Shudder"
+       },
+       {
+        "id": 2049,
+        "label": "Shudder"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_shudder_s",
+   "type": "series",
+   "name": "Shudder Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 21600,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 5,
+      "watch_region": "US",
+      "with_watch_providers": "99|204|2049",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Shudder Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 21600,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 5,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 99,
+        "label": "Shudder"
+       },
+       {
+        "id": 204,
+        "label": "Shudder"
+       },
+       {
+        "id": 2049,
+        "label": "Shudder"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_shudder_mt",
+   "type": "movie",
+   "name": "Best Shudder Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 60,
+      "watch_region": "US",
+      "with_watch_providers": "99|204|2049",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Shudder Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 60,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 99,
+        "label": "Shudder"
+       },
+       {
+        "id": 204,
+        "label": "Shudder"
+       },
+       {
+        "id": 2049,
+        "label": "Shudder"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_shudder_st",
+   "type": "series",
+   "name": "Best Shudder Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 20,
+      "watch_region": "US",
+      "with_watch_providers": "99|204|2049",
+      "with_watch_monetization_types": "flatrate|free|ads"
+     },
+     "formState": {
+      "catalogName": "Best Shudder Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "watchRegion": "US",
+      "providerJoinMode": "or",
+      "watchProviders": [
+       {
+        "id": 99,
+        "label": "Shudder"
+       },
+       {
+        "id": 204,
+        "label": "Shudder"
+       },
+       {
+        "id": 2049,
+        "label": "Shudder"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_mind_m",
+   "type": "movie",
+   "name": "Sci-Fi Mysteries",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "878,9648",
+      "vote_average.gte": 6.3,
+      "vote_count.gte": 150
+     },
+     "formState": {
+      "catalogName": "Sci-Fi Mysteries",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 150,
+      "voteAverageRange": [
+       6.3,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_mind_t",
+   "type": "movie",
+   "name": "Psychological Thrillers",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "9648,53",
+      "vote_average.gte": 6.8,
+      "vote_count.gte": 500
+     },
+     "formState": {
+      "catalogName": "Psychological Thrillers",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 500,
+      "voteAverageRange": [
+       6.8,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_mind_s",
+   "type": "series",
+   "name": "Mind-Bending Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "9648,10765",
+      "vote_average.gte": 7,
+      "vote_count.gte": 80
+     },
+     "formState": {
+      "catalogName": "Mind-Bending Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 80,
+      "voteAverageRange": [
+       7,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_adren_m",
+   "type": "movie",
+   "name": "High-Octane Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "28,53",
+      "vote_average.gte": 6.5,
+      "vote_count.gte": 700
+     },
+     "formState": {
+      "catalogName": "High-Octane Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 700,
+      "voteAverageRange": [
+       6.5,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_adren_s",
+   "type": "series",
+   "name": "High-Octane Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "10759",
+      "vote_average.gte": 7.5,
+      "vote_count.gte": 200
+     },
+     "formState": {
+      "catalogName": "High-Octane Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200,
+      "voteAverageRange": [
+       7.5,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_feel_m",
+   "type": "movie",
+   "name": "Feel-Good Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "35,10751",
+      "vote_average.gte": 6.5,
+      "vote_count.gte": 500
+     },
+     "formState": {
+      "catalogName": "Feel-Good Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 500,
+      "voteAverageRange": [
+       6.5,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_feel_s",
+   "type": "series",
+   "name": "Comfort Comedies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "35",
+      "without_genres": "80,10765,16",
+      "vote_average.gte": 7.7,
+      "vote_count.gte": 200
+     },
+     "formState": {
+      "catalogName": "Comfort Comedies",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200,
+      "voteAverageRange": [
+       7.7,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_grit_m",
+   "type": "movie",
+   "name": "Gritty Crime Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "80,18,53",
+      "vote_average.gte": 6.8,
+      "vote_count.gte": 400
+     },
+     "formState": {
+      "catalogName": "Gritty Crime Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 400,
+      "voteAverageRange": [
+       6.8,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_grit_s",
+   "type": "series",
+   "name": "Gritty Crime Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "80,18",
+      "vote_average.gte": 7.7,
+      "vote_count.gte": 200
+     },
+     "formState": {
+      "catalogName": "Gritty Crime Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200,
+      "voteAverageRange": [
+       7.7,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_epic_m",
+   "type": "movie",
+   "name": "Epic-Length Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_runtime.gte": 150,
+      "vote_average.gte": 7.2,
+      "vote_count.gte": 1000
+     },
+     "formState": {
+      "catalogName": "Epic-Length Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 1000,
+      "voteAverageRange": [
+       7.2,
+       10
+      ],
+      "runtimeRange": [
+       150,
+       400
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_epic_s",
+   "type": "series",
+   "name": "Epic Drama Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_genres": "10759,18",
+      "vote_average.gte": 7.8,
+      "vote_count.gte": 200
+     },
+     "formState": {
+      "catalogName": "Epic Drama Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200,
+      "voteAverageRange": [
+       7.8,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_space_m",
+   "type": "movie",
+   "name": "Space Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "9882|3801|252937|14626|161176",
+      "with_genres": "878|12",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Space Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_space_s",
+   "type": "series",
+   "name": "Space Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "9882|3801|252937|14626|161176",
+      "with_genres": "10765|10759",
+      "vote_count.gte": 15,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Space Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 15,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_timetravel_m",
+   "type": "movie",
+   "name": "Time Travel Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "4379|10854|186760",
+      "with_genres": "878",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Time Travel Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_timetravel_s",
+   "type": "series",
+   "name": "Time Travel Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "4379|10854|186760",
+      "with_genres": "10765",
+      "vote_count.gte": 15,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Time Travel Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 15,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_spies_m",
+   "type": "movie",
+   "name": "Spy Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "470|5265|4289|4654|3637",
+      "with_genres": "28|53",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Spy Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_spies_s",
+   "type": "series",
+   "name": "Spy Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "470|5265|4289|4654|3637",
+      "with_genres": "10759|80",
+      "vote_count.gte": 15,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Spy Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 15,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_revenge_m",
+   "type": "movie",
+   "name": "Revenge Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "9748|232766|155244",
+      "with_genres": "28|53",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Revenge Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_revenge_s",
+   "type": "series",
+   "name": "Revenge Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "9748|232766|155244",
+      "with_genres": "18|80",
+      "vote_count.gte": 15,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Revenge Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 15,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_superheroes_m",
+   "type": "movie",
+   "name": "Superhero Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "9715|155030|33637|158456",
+      "with_genres": "28|878",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Superhero Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_superheroes_s",
+   "type": "series",
+   "name": "Superhero Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "9715|155030|33637|158456",
+      "with_genres": "10759|10765",
+      "vote_count.gte": 15,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Superhero Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 15,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_vampires_m",
+   "type": "movie",
+   "name": "Vampire Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "3133|9259|342966|4978|185629",
+      "with_genres": "27|14",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Vampire Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_vampires_s",
+   "type": "series",
+   "name": "Vampire Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "3133|9259|342966|4978|185629",
+      "with_genres": "10765|18",
+      "vote_count.gte": 15,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Vampire Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 15,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_romcom_m",
+   "type": "movie",
+   "name": "Romantic Comedy Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "371534|9799|169993|165301",
+      "with_genres": "35|10749",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Romantic Comedy Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_romcom_s",
+   "type": "series",
+   "name": "Romantic Comedy Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "371534|9799|169993|165301",
+      "with_genres": "35",
+      "vote_count.gte": 15,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Romantic Comedy Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 15,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_martial_m",
+   "type": "movie",
+   "name": "Martial Arts Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "779|780|3436|156159|156162|14731",
+      "with_genres": "28",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Martial Arts Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_martial_s",
+   "type": "series",
+   "name": "Martial Arts Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_keywords": "779|780|3436|156159|156162|14731",
+      "with_genres": "10759",
+      "vote_count.gte": 15,
+      "vote_average.gte": 6
+     },
+     "formState": {
+      "catalogName": "Martial Arts Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 15,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.collection.10",
+   "type": "movie",
+   "name": "Star Wars",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.726871",
+   "type": "movie",
+   "name": "Dune",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.8091",
+   "type": "movie",
+   "name": "Alien",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.399",
+   "type": "movie",
+   "name": "Predator",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.528",
+   "type": "movie",
+   "name": "Terminator",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.2344",
+   "type": "movie",
+   "name": "The Matrix",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.173710",
+   "type": "movie",
+   "name": "Planet of the Apes",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.115575",
+   "type": "movie",
+   "name": "Star Trek",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.328",
+   "type": "movie",
+   "name": "Jurassic Park",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.264",
+   "type": "movie",
+   "name": "Back to the Future",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.119",
+   "type": "movie",
+   "name": "The Lord of the Rings",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.121938",
+   "type": "movie",
+   "name": "The Hobbit",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.1241",
+   "type": "movie",
+   "name": "Harry Potter",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.295",
+   "type": "movie",
+   "name": "Pirates of the Caribbean",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.131635",
+   "type": "movie",
+   "name": "The Hunger Games",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.1733",
+   "type": "movie",
+   "name": "The Mummy",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.404609",
+   "type": "movie",
+   "name": "John Wick",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.87359",
+   "type": "movie",
+   "name": "Mission: Impossible",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.645",
+   "type": "movie",
+   "name": "James Bond",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.31562",
+   "type": "movie",
+   "name": "Bourne",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.9485",
+   "type": "movie",
+   "name": "Fast & Furious",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.8945",
+   "type": "movie",
+   "name": "Mad Max",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.1570",
+   "type": "movie",
+   "name": "Die Hard",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.84",
+   "type": "movie",
+   "name": "Indiana Jones",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.1575",
+   "type": "movie",
+   "name": "Rocky",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.2602",
+   "type": "movie",
+   "name": "Scream",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.313086",
+   "type": "movie",
+   "name": "The Conjuring",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.91361",
+   "type": "movie",
+   "name": "Halloween",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.656",
+   "type": "movie",
+   "name": "Saw",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.8864",
+   "type": "movie",
+   "name": "Final Destination",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.1960",
+   "type": "movie",
+   "name": "Evil Dead",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.8581",
+   "type": "movie",
+   "name": "A Nightmare on Elm Street",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.9735",
+   "type": "movie",
+   "name": "Friday the 13th",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.230",
+   "type": "movie",
+   "name": "The Godfather",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.304",
+   "type": "movie",
+   "name": "Ocean's",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.263",
+   "type": "movie",
+   "name": "The Dark Knight",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.382685",
+   "type": "movie",
+   "name": "Now You See Me",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.102322",
+   "type": "movie",
+   "name": "Sherlock Holmes",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.523855",
+   "type": "movie",
+   "name": "The Equalizer",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.945",
+   "type": "movie",
+   "name": "Lethal Weapon",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.14890",
+   "type": "movie",
+   "name": "Bad Boys",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.90863",
+   "type": "movie",
+   "name": "Rush Hour",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.collection.85861",
+   "type": "movie",
+   "name": "Beverly Hills Cop",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "hideWatchedTrakt": false,
+    "hideUnreleasedDigital": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_marvel_m",
+   "type": "movie",
+   "name": "Marvel Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_companies": "420|13252|7505",
+      "vote_count.gte": 30
+     },
+     "formState": {
+      "catalogName": "Marvel Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 30
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_marvel_s",
+   "type": "series",
+   "name": "Marvel Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_companies": "420|38679|13252|7505",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "Marvel Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 10
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_dc_m",
+   "type": "movie",
+   "name": "DC Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_companies": "184898|9993|429",
+      "vote_count.gte": 30
+     },
+     "formState": {
+      "catalogName": "DC Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 30
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_dc_s",
+   "type": "series",
+   "name": "DC Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_companies": "184898|9993|429",
+      "vote_count.gte": 10
+     },
+     "formState": {
+      "catalogName": "DC Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 10
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_pixar_m",
+   "type": "movie",
+   "name": "Pixar",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_companies": "3",
+      "vote_count.gte": 30
+     },
+     "formState": {
+      "catalogName": "Pixar",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 30
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_dreamworks_m",
+   "type": "movie",
+   "name": "DreamWorks",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_companies": "521",
+      "vote_count.gte": 30
+     },
+     "formState": {
+      "catalogName": "DreamWorks",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 30
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_ghibli_m",
+   "type": "movie",
+   "name": "Studio Ghibli",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_companies": "10342",
+      "vote_count.gte": 30
+     },
+     "formState": {
+      "catalogName": "Studio Ghibli",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 30
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_illumination_m",
+   "type": "movie",
+   "name": "Illumination",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "with_companies": "6704",
+      "vote_count.gte": 30
+     },
+     "formState": {
+      "catalogName": "Illumination",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 30
+     }
+    },
+    "hideWatchedTrakt": false
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d20_m",
+   "type": "movie",
+   "name": "2020s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 100,
+      "primary_release_date.gte": "2020-01-01",
+      "primary_release_date.lte": "2029-12-31"
+     },
+     "formState": {
+      "catalogName": "2020s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "primaryReleaseFrom": "2020-01-01",
+      "primaryReleaseTo": "2029-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d20_mt",
+   "type": "movie",
+   "name": "Best 2020s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 1500,
+      "primary_release_date.gte": "2020-01-01",
+      "primary_release_date.lte": "2029-12-31"
+     },
+     "formState": {
+      "catalogName": "Best 2020s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 1500,
+      "primaryReleaseFrom": "2020-01-01",
+      "primaryReleaseTo": "2029-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_d20_s",
+   "type": "series",
+   "name": "2020s Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 80,
+      "without_genres": "10767,10763,10766,10764",
+      "first_air_date.gte": "2020-01-01",
+      "first_air_date.lte": "2029-12-31"
+     },
+     "formState": {
+      "catalogName": "2020s Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 80,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "firstAirFrom": "2020-01-01",
+      "firstAirTo": "2029-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d10_m",
+   "type": "movie",
+   "name": "2010s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 100,
+      "primary_release_date.gte": "2010-01-01",
+      "primary_release_date.lte": "2019-12-31"
+     },
+     "formState": {
+      "catalogName": "2010s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "primaryReleaseFrom": "2010-01-01",
+      "primaryReleaseTo": "2019-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d10_mt",
+   "type": "movie",
+   "name": "Best 2010s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 1500,
+      "primary_release_date.gte": "2010-01-01",
+      "primary_release_date.lte": "2019-12-31"
+     },
+     "formState": {
+      "catalogName": "Best 2010s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 1500,
+      "primaryReleaseFrom": "2010-01-01",
+      "primaryReleaseTo": "2019-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_d10_s",
+   "type": "series",
+   "name": "2010s Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 80,
+      "without_genres": "10767,10763,10766,10764",
+      "first_air_date.gte": "2010-01-01",
+      "first_air_date.lte": "2019-12-31"
+     },
+     "formState": {
+      "catalogName": "2010s Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 80,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "firstAirFrom": "2010-01-01",
+      "firstAirTo": "2019-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d00_m",
+   "type": "movie",
+   "name": "2000s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 100,
+      "primary_release_date.gte": "2000-01-01",
+      "primary_release_date.lte": "2009-12-31"
+     },
+     "formState": {
+      "catalogName": "2000s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "primaryReleaseFrom": "2000-01-01",
+      "primaryReleaseTo": "2009-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d00_mt",
+   "type": "movie",
+   "name": "Best 2000s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 1500,
+      "primary_release_date.gte": "2000-01-01",
+      "primary_release_date.lte": "2009-12-31"
+     },
+     "formState": {
+      "catalogName": "Best 2000s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 1500,
+      "primaryReleaseFrom": "2000-01-01",
+      "primaryReleaseTo": "2009-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_d00_s",
+   "type": "series",
+   "name": "2000s Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 80,
+      "without_genres": "10767,10763,10766,10764",
+      "first_air_date.gte": "2000-01-01",
+      "first_air_date.lte": "2009-12-31"
+     },
+     "formState": {
+      "catalogName": "2000s Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 80,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "firstAirFrom": "2000-01-01",
+      "firstAirTo": "2009-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d90_m",
+   "type": "movie",
+   "name": "1990s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 100,
+      "primary_release_date.gte": "1990-01-01",
+      "primary_release_date.lte": "1999-12-31"
+     },
+     "formState": {
+      "catalogName": "1990s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "primaryReleaseFrom": "1990-01-01",
+      "primaryReleaseTo": "1999-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d90_mt",
+   "type": "movie",
+   "name": "Best 1990s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 600,
+      "primary_release_date.gte": "1990-01-01",
+      "primary_release_date.lte": "1999-12-31"
+     },
+     "formState": {
+      "catalogName": "Best 1990s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 600,
+      "primaryReleaseFrom": "1990-01-01",
+      "primaryReleaseTo": "1999-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_d90_s",
+   "type": "series",
+   "name": "1990s Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "without_genres": "10767,10763,10766,10764",
+      "first_air_date.gte": "1990-01-01",
+      "first_air_date.lte": "1999-12-31"
+     },
+     "formState": {
+      "catalogName": "1990s Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "firstAirFrom": "1990-01-01",
+      "firstAirTo": "1999-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d80_m",
+   "type": "movie",
+   "name": "1980s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 100,
+      "primary_release_date.gte": "1980-01-01",
+      "primary_release_date.lte": "1989-12-31"
+     },
+     "formState": {
+      "catalogName": "1980s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "primaryReleaseFrom": "1980-01-01",
+      "primaryReleaseTo": "1989-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d80_mt",
+   "type": "movie",
+   "name": "Best 1980s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 600,
+      "primary_release_date.gte": "1980-01-01",
+      "primary_release_date.lte": "1989-12-31"
+     },
+     "formState": {
+      "catalogName": "Best 1980s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 600,
+      "primaryReleaseFrom": "1980-01-01",
+      "primaryReleaseTo": "1989-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_d80_s",
+   "type": "series",
+   "name": "1980s Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "without_genres": "10767,10763,10766,10764",
+      "first_air_date.gte": "1980-01-01",
+      "first_air_date.lte": "1989-12-31"
+     },
+     "formState": {
+      "catalogName": "1980s Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "firstAirFrom": "1980-01-01",
+      "firstAirTo": "1989-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d70_m",
+   "type": "movie",
+   "name": "1970s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 100,
+      "primary_release_date.gte": "1970-01-01",
+      "primary_release_date.lte": "1979-12-31"
+     },
+     "formState": {
+      "catalogName": "1970s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 100,
+      "primaryReleaseFrom": "1970-01-01",
+      "primaryReleaseTo": "1979-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_d70_mt",
+   "type": "movie",
+   "name": "Best 1970s Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 600,
+      "primary_release_date.gte": "1970-01-01",
+      "primary_release_date.lte": "1979-12-31"
+     },
+     "formState": {
+      "catalogName": "Best 1970s Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 600,
+      "primaryReleaseFrom": "1970-01-01",
+      "primaryReleaseTo": "1979-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_d70_s",
+   "type": "series",
+   "name": "1970s Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "without_genres": "10767,10763,10766,10764",
+      "first_air_date.gte": "1970-01-01",
+      "first_air_date.lte": "1979-12-31"
+     },
+     "formState": {
+      "catalogName": "1970s Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ],
+      "firstAirFrom": "1970-01-01",
+      "firstAirTo": "1979-12-31"
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_korea_m",
+   "type": "movie",
+   "name": "Korean Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6,
+      "with_original_language": "ko"
+     },
+     "formState": {
+      "catalogName": "Korean Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_korea_s",
+   "type": "series",
+   "name": "Korean Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "vote_average.gte": 6.5,
+      "with_original_language": "ko",
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Korean Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "voteAverageRange": [
+       6.5,
+       10
+      ],
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_korea_mt",
+   "type": "movie",
+   "name": "Best Korean Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 200,
+      "with_original_language": "ko"
+     },
+     "formState": {
+      "catalogName": "Best Korean Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_japan_m",
+   "type": "movie",
+   "name": "Japanese Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6,
+      "with_original_language": "ja",
+      "without_genres": "16"
+     },
+     "formState": {
+      "catalogName": "Japanese Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_japan_s",
+   "type": "series",
+   "name": "Japanese Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "vote_average.gte": 6.5,
+      "with_original_language": "ja",
+      "without_genres": "16,10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Japanese Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "voteAverageRange": [
+       6.5,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_japan_mt",
+   "type": "movie",
+   "name": "Best Japanese Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 200,
+      "with_original_language": "ja",
+      "without_genres": "16"
+     },
+     "formState": {
+      "catalogName": "Best Japanese Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_anime_m",
+   "type": "movie",
+   "name": "Anime Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6,
+      "with_original_language": "ja",
+      "with_genres": "16"
+     },
+     "formState": {
+      "catalogName": "Anime Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_anime_s",
+   "type": "series",
+   "name": "Anime Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "vote_average.gte": 6.5,
+      "with_original_language": "ja",
+      "with_genres": "16"
+     },
+     "formState": {
+      "catalogName": "Anime Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "voteAverageRange": [
+       6.5,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_anime_mt",
+   "type": "movie",
+   "name": "Best Anime Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 200,
+      "with_original_language": "ja",
+      "with_genres": "16"
+     },
+     "formState": {
+      "catalogName": "Best Anime Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_france_m",
+   "type": "movie",
+   "name": "French Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6,
+      "with_original_language": "fr"
+     },
+     "formState": {
+      "catalogName": "French Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_france_s",
+   "type": "series",
+   "name": "French Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "vote_average.gte": 6.5,
+      "with_original_language": "fr",
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "French Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "voteAverageRange": [
+       6.5,
+       10
+      ],
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_france_mt",
+   "type": "movie",
+   "name": "Best French Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 200,
+      "with_original_language": "fr"
+     },
+     "formState": {
+      "catalogName": "Best French Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_nordic_m",
+   "type": "movie",
+   "name": "Nordic Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6,
+      "with_origin_country": "SE|NO|DK|FI|IS"
+     },
+     "formState": {
+      "catalogName": "Nordic Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_nordic_s",
+   "type": "series",
+   "name": "Nordic Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "vote_average.gte": 6.5,
+      "with_origin_country": "SE|NO|DK|FI|IS",
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Nordic Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "voteAverageRange": [
+       6.5,
+       10
+      ],
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_nordic_mt",
+   "type": "movie",
+   "name": "Best Nordic Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 200,
+      "with_origin_country": "SE|NO|DK|FI|IS"
+     },
+     "formState": {
+      "catalogName": "Best Nordic Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_latin_m",
+   "type": "movie",
+   "name": "Spanish-Language Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6,
+      "with_original_language": "es"
+     },
+     "formState": {
+      "catalogName": "Spanish-Language Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_latin_s",
+   "type": "series",
+   "name": "Spanish-Language Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "vote_average.gte": 6.5,
+      "with_original_language": "es",
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Spanish-Language Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "voteAverageRange": [
+       6.5,
+       10
+      ],
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_latin_mt",
+   "type": "movie",
+   "name": "Best Spanish-Language Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 200,
+      "with_original_language": "es"
+     },
+     "formState": {
+      "catalogName": "Best Spanish-Language Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_india_m",
+   "type": "movie",
+   "name": "Indian Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6,
+      "with_origin_country": "IN"
+     },
+     "formState": {
+      "catalogName": "Indian Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_india_s",
+   "type": "series",
+   "name": "Indian Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "vote_average.gte": 6.5,
+      "with_origin_country": "IN",
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "Indian Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "voteAverageRange": [
+       6.5,
+       10
+      ],
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_india_mt",
+   "type": "movie",
+   "name": "Best Indian Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 200,
+      "with_origin_country": "IN"
+     },
+     "formState": {
+      "catalogName": "Best Indian Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 200
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_britain_m",
+   "type": "movie",
+   "name": "British Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 50,
+      "vote_average.gte": 6,
+      "with_origin_country": "GB"
+     },
+     "formState": {
+      "catalogName": "British Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 50,
+      "voteAverageRange": [
+       6,
+       10
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.series.nh_britain_s",
+   "type": "series",
+   "name": "British Shows",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 43200,
+   "metadata": {
+    "description": "TMDB Discover (tv)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "tv",
+     "params": {
+      "include_adult": false,
+      "sort_by": "popularity.desc",
+      "vote_count.gte": 20,
+      "vote_average.gte": 6.5,
+      "with_origin_country": "GB",
+      "without_genres": "10767,10763,10766,10764"
+     },
+     "formState": {
+      "catalogName": "British Shows",
+      "discoverSource": "tmdb",
+      "catalogType": "series",
+      "sortBy": "popularity.desc",
+      "cacheTTL": 43200,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 20,
+      "voteAverageRange": [
+       6.5,
+       10
+      ],
+      "excludeGenres": [
+       {
+        "id": 10767,
+        "label": "Talk"
+       },
+       {
+        "id": 10763,
+        "label": "News"
+       },
+       {
+        "id": 10766,
+        "label": "Soap"
+       },
+       {
+        "id": 10764,
+        "label": "Reality"
+       }
+      ]
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  },
+  {
+   "id": "tmdb.discover.movie.nh_britain_mt",
+   "type": "movie",
+   "name": "Best British Movies",
+   "enabled": true,
+   "showInHome": false,
+   "source": "tmdb",
+   "cacheTTL": 86400,
+   "metadata": {
+    "description": "TMDB Discover (movie)",
+    "discover": {
+     "version": 2,
+     "source": "tmdb",
+     "mediaType": "movie",
+     "params": {
+      "include_adult": false,
+      "sort_by": "vote_average.desc",
+      "vote_count.gte": 1000,
+      "with_origin_country": "GB"
+     },
+     "formState": {
+      "catalogName": "Best British Movies",
+      "discoverSource": "tmdb",
+      "catalogType": "movie",
+      "sortBy": "vote_average.desc",
+      "cacheTTL": 86400,
+      "includeAdult": false,
+      "releasedOnly": false,
+      "voteCountMin": 1000
+     }
+    },
+    "hideWatchedTrakt": true
+   }
+  }
+ ]
+}
